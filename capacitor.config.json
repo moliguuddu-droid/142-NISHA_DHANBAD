@@ -1,0 +1,8 @@
+{
+  "appId": "com.nisha.dhanbad142",
+  "appName": "142 NISHA_DHANBAD",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
